@@ -49,11 +49,11 @@
   <p>My hardware is a woeful 8GB Lenovo ThinkCentre M910q (womp womp), but I want to use what I have right now. 
     From what I can see, Ollama can run with 8GB by selecting a small model.</p>
 
- <p>Once it was installed I did two tests. One was to ask a random geography question and then a pop culture question, like who Molly Meldrum and Kylie Minogue were. 
-   The geography question, name the capital of Australia, was correct but the pop culture answers were wrong.</p>
+ <p>Once it was installed I did two tests. One was to ask a random geography question and then a pop music question, like who is Kylie Minogue. The geography question, name the capital of Australia, was correct. The next response was that "Sia Furler, better known by her stage name Kylie Minogue". 
+   A trap if you don't know or don't fact check elsewhere and suggests the limitations of the 3B model. What will a larger model come back with?</p>
 
-<p>The second thing I tried was to get it analyse a PDF document, Sherman Kent and the Profession of Intelligence Analysis. It gave me a timeline of his life and a list of published works from the article. 
-  But I wanted what I see as the nugget of the article a list of “Kent’s Analytic Doctrine.”</p>
+<p>The second thing I tried was to get it analyse a PDF document. I uploaded "Sherman Kent and the Profession of Intelligence Analysis". It gave me a timeline of his life and a list of published works from the article. But I wanted what I see as the nugget of the article a list of “Kent’s Analytic Doctrine.” When I tried to copy and paste the article I got a error, 400 Bad Request: the prompt is longer than the context length currently available to the model". 
+  So the earlier response to the Kent article was probably truncated because the article was too big for the model to cope with.</p>
 
   <p>
    <b>Reflections</b>
@@ -66,7 +66,12 @@ The model I selected seems unreliable for fact checking or getting a summary of 
 <b>Emerging questions</b> If I try these questions and tasks again what will a larger model give me?
   </p>
 
-  <p><b>Future action</b> I’ve ordered two 16GB RAM sticks, which will bring the M910q up to 32GB. I am keen to try a larger AI model and see what I get back.
+  <p><b>Future action</b> I’ve ordered two 16GB RAM sticks, which will bring the M910q up to 32GB. 
+    I am keen to try a larger AI model and see what I get back. Next steps: larger model test
+* Name the capital of Australia. Pass = Canberra
+* Who is Kylie Minogue? Fail = mention of Sia Furler
+* Summarise the Sherman Kent article and list "Kent's Analytic Doctrine." Pass = list of list of “Kent’s Analytic Doctrine.”
+* Time: faster than 11 mins
   </p>
 </div>
 
