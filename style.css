@@ -185,6 +185,13 @@ body {
   padding-bottom: 0;
 }
 
+.article-body img {
+  display: block;
+  margin-inline: auto;
+  max-width: 100%;
+  height: auto;
+}
+
 .article-body {
   font-size: 1rem;
   line-height: 1.75;
